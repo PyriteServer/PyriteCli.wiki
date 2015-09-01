@@ -1,11 +1,11 @@
 ###Usage
 ```PyriteCli [ -x|--xsize X ] [ -y|--ysize Y ] [ -z|--zsize Z ] [ -u|--texturex U ] [ -v|--texturey V ] [ -s|--scaletexture S ] [ -m|--mtl M ] [ -t|--texture T ] [ -o|--obj ] [ --writemtl ] [ -e|--ebo ] [ -p|--openctm ] [ -c|--forcecubical ] [ -d|--debug ] OUT IN```                                                                                                                                                                                                                                                                                                                                      
                                                                                                                                 
-positional arguments:                                                                                                           
+####Positional                                                                                                          
  OUT                 Output folder                                                                                              
  IN                  .Obj to process                                                                            
                                                                                                                                 
-optional arguments:                                                                                                             
+####Optional                                                                                                             
  ```--writemtl```          Writes one MTL file per texture and updates OBJ to reference it.  Use this if you want to be able to drag your OBJ into a 3d editor like Meshlab or Unity.
                                                                                                                                  
  ```-c, --forcecubical```  X Y Z grid dimensions will be equal, and world space will be grown to fill a containing cube.  All generated output will be cube shaped.
